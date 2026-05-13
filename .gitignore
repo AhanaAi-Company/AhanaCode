@@ -1,0 +1,6 @@
+node_modules/
+*.vsix
+
+production_build/node_modules/
+
+.DS_Store

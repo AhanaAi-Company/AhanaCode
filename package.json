@@ -1,0 +1,158 @@
+{
+  "name": "code-studio",
+  "displayName": "Code Studio",
+  "description": "AI-powered code editor",
+  "version": "1.1.0",
+  "publisher": "code-studio",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeremydh911/code-studio.git"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./production_build/dist/src/index.js",
+  "scripts": {
+    "build": "npm --prefix ./production_build run build",
+    "vscode:prepublish": "npm --prefix ./production_build run build"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "code-studio.openChat",
+        "title": "Open Code Studio Chat",
+        "icon": "resources/icon.svg"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "codeStudio",
+          "title": "Code Studio",
+          "icon": "resources/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "codeStudio": [
+        {
+          "id": "codeStudioChat",
+          "name": "Chat",
+          "type": "webview"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Code Studio",
+      "properties": {
+        "codeStudio.novaUrl": {
+          "type": "string",
+          "default": "http://127.0.0.1:8089",
+          "description": "Nova MOAT server URL (or direct vLLM URL)"
+        },
+        "codeStudio.model": {
+          "type": "string",
+          "default": "nova",
+          "description": "Model name to send in chat completion requests"
+        },
+        "codeStudio.maxTokens": {
+          "type": "number",
+          "default": 32768,
+          "minimum": 64,
+          "maximum": 2000000,
+          "description": "Maximum tokens per response (model context window is 2M)"
+        },
+        "codeStudio.temperature": {
+          "type": "number",
+          "default": 0.7,
+          "minimum": 0,
+          "maximum": 2,
+          "description": "Sampling temperature (0 = deterministic, 2 = creative)"
+        },
+        "codeStudio.systemPrompt": {
+          "type": "string",
+          "default": "You are a concise, expert coding assistant inside VS Code. Be brief and precise.",
+          "description": "Default system prompt used for the chat panel"
+        },
+        "codeStudio.agentsDir": {
+          "type": "string",
+          "default": "~/.config/Code/User/prompts",
+          "description": "Directory containing .md agent prompt files for the Agents panel"
+        },
+        "codeStudio.maxAgents": {
+          "type": "number",
+          "default": 20,
+          "minimum": 1,
+          "maximum": 30,
+          "description": "Maximum number of concurrent agent tasks"
+        },
+        "codeStudio.autoApprove": {
+          "type": "boolean",
+          "default": false,
+          "description": "Auto-approve file writes and commands without confirmation prompts"
+        },
+        "codeStudio.autoApproveScope": {
+          "type": "string",
+          "default": "writes",
+          "enum": ["writes", "all", "non-destructive"],
+          "enumDescriptions": [
+            "Auto-approve file writes only",
+            "Auto-approve all operations including destructive commands",
+            "Auto-approve non-destructive operations such as reads and searches"
+          ],
+          "description": "Scope of operations that are auto-approved"
+        },
+        "codeStudio.yoloMode": {
+          "type": "boolean",
+          "default": false,
+          "description": "YOLO mode — fully autonomous, auto-approves everything and loops until done"
+        },
+        "codeStudio.actFontSize": {
+          "type": "number",
+          "default": 14,
+          "minimum": 11,
+          "maximum": 22,
+          "description": "Act mode output font size in the chat panel"
+        },
+        "codeStudio.actContrast": {
+          "type": "string",
+          "default": "normal",
+          "enum": ["normal", "high", "max"],
+          "enumDescriptions": [
+            "Dim green on dark background",
+            "Bright white on dark green background",
+            "Yellow on black for maximum contrast"
+          ],
+          "description": "Act mode output contrast preset"
+        },
+        "codeStudio.maxIterations": {
+          "type": "number",
+          "default": 120,
+          "minimum": 10,
+          "maximum": 500,
+          "description": "Act mode: maximum tool-call iterations per session before stopping"
+        },
+        "codeStudio.continuationBudget": {
+          "type": "number",
+          "default": 10,
+          "minimum": 0,
+          "maximum": 50,
+          "description": "Act mode (YOLO/auto-approve): how many extra tasks the agent autonomously picks up after completing the first one"
+        },
+        "codeStudio.workModeStrict": {
+          "type": "boolean",
+          "default": true,
+          "description": "Act mode: enforce strict work mode — block ask_followup_question and force every response to contain a tool call"
+        },
+        "codeStudio.plannerVerbose": {
+          "type": "boolean",
+          "default": false,
+          "description": "Plan mode: show full step-by-step tool output (true) or only the final plan summary (false)"
+        }
+      }
+    }
+  }
+}
