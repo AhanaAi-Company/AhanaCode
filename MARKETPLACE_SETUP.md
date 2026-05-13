@@ -4,7 +4,7 @@ This extension is locally prepared for Marketplace publishing as:
 
 - Extension name: `code-studio-pro`
 - Display name: `Code Studio Pro`
-- Publisher: `jeremydh911`
+- Publisher: `AhanaAi-co`
 - Version: `1.1.1`
 
 ## Remaining account-side steps
@@ -12,12 +12,12 @@ This extension is locally prepared for Marketplace publishing as:
 These steps must be completed outside this sandbox because Marketplace domains and Microsoft sign-in are blocked here.
 
 1. Sign in to the Visual Studio Marketplace publisher management portal.
-2. Create a publisher with the ID `jeremydh911` if it does not already exist.
+2. Create a publisher with the ID `AhanaAi-co` if it does not already exist.
 3. Create an Azure DevOps Personal Access Token with Marketplace publish permissions.
 4. Log in locally:
 
 ```bash
-npx @vscode/vsce login jeremydh911
+npx @vscode/vsce login AhanaAi-co
 ```
 
 5. Publish the extension:
