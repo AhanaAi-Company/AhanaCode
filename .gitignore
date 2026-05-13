@@ -1,6 +1,17 @@
-node_modules/
-*.vsix
+*
+!.gitignore
+!package.json
+!README.md
+!LICENSE.txt
+!resources/
+!resources/icon.png
+!resources/icon.svg
+!production_build/
+production_build/*
+!production_build/dist/
+production_build/dist/*
+!production_build/dist/src/
+!production_build/dist/src/**
 
-production_build/node_modules/
-
+.git/
 .DS_Store
