@@ -8,11 +8,11 @@
   "icon": "resources/icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/AhanaAi-Company/code-studio-pro.git"
+    "url": "https://github.com/jeremydh911/code-studio.git"
   },
-  "homepage": "https://github.com/AhanaAi-Company/code-studio-pro",
+  "homepage": "https://github.com/jeremydh911/code-studio",
   "bugs": {
-    "url": "https://github.com/AhanaAi-Company/code-studio-pro/issues"
+    "url": "https://github.com/jeremydh911/code-studio/issues"
   },
   "categories": [
     "AI",

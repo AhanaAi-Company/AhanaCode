@@ -28,4 +28,4 @@ Code Studio Pro is free for individual consumer use. Commercial, organizational,
 
 ## Repository
 
-Source and issue tracking live at https://github.com/AhanaAi-Company/code-studio-pro
+Source and issue tracking live at https://github.com/jeremydh911/code-studio
