@@ -1,13 +1,32 @@
 {
-  "name": "code-studio",
-  "displayName": "Code Studio",
-  "description": "AI-powered code editor",
-  "version": "1.1.0",
+  "name": "code-studio-pro",
+  "displayName": "Code Studio Pro",
+  "description": "Autonomous AI coding agent for VS Code with chat, planning, tool execution, memory, and tool-driven workflows.",
+  "version": "1.1.1",
   "publisher": "code-studio",
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "icon": "resources/icon.png",
   "repository": {
     "type": "git",
     "url": "https://github.com/jeremydh911/code-studio.git"
   },
+  "homepage": "https://github.com/jeremydh911/code-studio",
+  "bugs": {
+    "url": "https://github.com/jeremydh911/code-studio/issues"
+  },
+  "categories": [
+    "AI",
+    "Other"
+  ],
+  "keywords": [
+    "ai",
+    "agent",
+    "chat",
+    "coding",
+    "assistant",
+    "llm",
+    "automation"
+  ],
   "engines": {
     "vscode": "^1.80.0"
   },

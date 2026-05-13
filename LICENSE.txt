@@ -1,0 +1,75 @@
+Code Studio Pro Consumer and Commercial License
+
+Copyright (c) 2026 Jeremy D Harlin
+All rights reserved.
+
+1. Definitions
+
+"Software" means Code Studio Pro, including source code, compiled code, assets,
+documentation, updates, and related materials distributed with this project.
+
+"Consumer Use" means use by an individual natural person for personal,
+non-commercial, educational, hobby, or evaluation purposes, where the Software
+is not used on behalf of an organization and not used to provide paid services
+to third parties.
+
+"Organizational Use" means any use by or for a company, business, nonprofit,
+government entity, educational institution, contractor, team, or other legal
+entity, including internal use, client work, revenue-generating work, managed
+service use, hosted use, or any use by more than one person under an
+organizational context.
+
+2. Free Consumer License
+
+Subject to the terms of this License, the licensor grants individuals a
+limited, non-exclusive, non-transferable, revocable license to use, copy, and
+modify the Software for Consumer Use at no charge.
+
+3. Commercial and Organizational License Required
+
+Organizational Use is not permitted under the free consumer license. A separate
+paid commercial license from the licensor is required for any Organizational
+Use.
+
+Without a paid commercial license, you may not:
+
+- use the Software within or for an organization;
+- use the Software for paid consulting, contracting, or client services;
+- use the Software in connection with revenue-generating activities;
+- redistribute, sublicense, sell, lease, or offer the Software as a hosted or
+	managed service;
+- deploy the Software for team-wide, enterprise, institutional, or production
+	organizational use.
+
+4. Redistribution
+
+You may not redistribute the Software, in source or binary form, except with
+prior written permission from the licensor.
+
+5. Ownership
+
+The Software is licensed, not sold. The licensor retains all right, title, and
+interest in and to the Software and all related intellectual property rights.
+
+6. Termination
+
+This License terminates automatically if you violate any term of this License.
+Upon termination, you must cease all use of the Software and destroy all copies
+in your possession or control.
+
+7. No Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+8. Limitation of Liability
+
+IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+9. Commercial Licensing Contact
+
+For commercial or organizational licensing, contact the licensor directly.

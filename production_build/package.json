@@ -1,7 +1,7 @@
 {
-  "name": "ahana-production-build",
-  "version": "1.1.0",
-  "description": "Modular production-ready architecture",
+  "name": "code-studio-pro-production-build",
+  "version": "1.1.1",
+  "description": "Modular production runtime for Code Studio Pro",
   "main": "dist/index.js",
   "scripts": {
     "build": "tsc",
